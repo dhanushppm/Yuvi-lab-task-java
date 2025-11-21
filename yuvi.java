@@ -18,7 +18,7 @@ public class yuvi {
 
     static void printHeader(int n) {
         System.out.print("    ");
-        for (int i = 0; i < n; i++) System.out.printf(" %02d ", i);
+        for (int i = 0; i < n; i++) System.out.printf(" %02d  ", i);
         System.out.println();
     }
 
@@ -90,4 +90,5 @@ public class yuvi {
 
         System.out.println("\nNumber " + target + " appeared " + count + " time(s).");
     }
+
 }
